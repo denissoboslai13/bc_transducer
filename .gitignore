@@ -1,0 +1,6 @@
+# Rust build artifacts
+/target
+
+# Generated from copyrighted dictionary data (IKSz / Cambridge / OED);
+# keep in the private thesis repo and supply locally for full-corpus tests.
+tests/golden.json
